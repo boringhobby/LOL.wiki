@@ -2,13 +2,8 @@ Welcome to the LOL wiki!
 
 #1
 
-Die Welt so putt
-Die Wahrheit
 
-Donnerstag ist Gedichtetag auf der Wahrheit. Heute darf sich die Leserschaft an einem Poem über die unschönen Seiten des Lebens erfreuen.von Peter Köhler
-
-
-  Foto:  ap
+__ Peter Köhler __
 
 Die Welt so putt
 
